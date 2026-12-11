@@ -1,31 +1,31 @@
 # Bas du bloc
 
 ## Couplet 1
-Assis en bas du bloc (6)
-Avec tous les potos, on est bien (9)
-La BAC qui fait sa ronde (6)
-Tout disparaît, on n'entend plus rien (9)
+J'ai grandi dans le bât' (6)
+La mif en bas, j'oublie pas d'où j'viens (9)
+Gyrophare dans la nuit (6)
+On s'disperse, et demain on r'vient (9)
 
 ## Couplet 2
-La rue m'a fait grandir (6)
-Ici t'apprends très vite à jamais faiblir (11)
-Les grands nous ont montré (6)
-Jamais balancer, toujours rester soudés (11)
+La té-ci m'a forgé (6)
+J'ai vu les miens tomber, j'ai jamais plié (11)
+Les grands m'ont dit « tais-toi » (6)
+Ici on parle pas, la loyauté d'abord (11)
 
 ## Couplet 3
-Ma mère a tant prié (6)
-Pour jamais voir son fils au parloir (9)
-Mais la rue a ses lois (6)
-Des potos sont tombés dans le noir (9)
+Mama pleure en silence (6)
+Elle prie pour pas m'voir derrière les murs (9)
+Mais la rue a ses codes (6)
+Des frérots partis trop tôt, c'est dur (9)
 
 ## Couplet 4
-Ici les nuits sont longues (6)
-On fait des tours en scooter jusqu'à minuit (11)
-Le froid, la faim, l'ennui (6)
-Ici personne a lâché, personne a fui (11)
+Les nuits n'ont pas de fin (6)
+En T-max on fait l'tour jusqu'au p'tit matin (11)
+Le froid, la dalle, l'ennui (6)
+Et personne a lâché, personne est parti (11)
 
 ## Outro
-Moi, j'ai pas reculé (6)
-Mon quartier dans le sang, c'est écrit (9)
+Moi j'ai jamais r'culé (6)
+C'est écrit, le quartier dans mes veines (9)
 Du béton jusqu'au ciel (6)
-Ici c'est la rue, la vraie, ma vie (9)
+J'ai tout donné, j'regrette pas mes peines (9)

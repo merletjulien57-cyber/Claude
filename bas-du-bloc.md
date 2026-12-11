@@ -20,7 +20,7 @@ Des frérots partis, c'est l'désespoir (9)
 
 ## Couplet 4
 On nehess pas la nuit (6)
-En T-max, sapé 1.1, jusqu'à minuit (11)
+T-max, sapé 1.1, jusqu'à minuit (11)
 Fakalay, cet ennui (6)
 Ici personne a lâché, personne a fui (11)
 
@@ -41,6 +41,6 @@ Ici c'est la rue, la vraie, ma vie (9)
 - **reum** (verlan de « mère ») : la mère
 - **dehek** : le rire, la rigolade
 - **nehess** : dormir
-- **1.1** : style vestimentaire (compté « un-un », 2 syllabes)
+- **1.1** : style vestimentaire (se lit « un point un », 3 syllabes)
 - **fakalay** : pas mon style, ça me plaît pas
 - **gwer** : un Blanc (à l'origine péjoratif, ici retourné en signe de fraternité)

@@ -8,7 +8,7 @@ Chacun fuit, on connaît trop l'époque (9)
 
 ## Couplet 2
 La rue m'a fait grandir (6)
-Ici t'apprends vite à pas trembler, pas fléchir (11)
+Ici t'apprends très vite à jamais fléchir (11)
 Les grands m'ont dit « tenir » (6)
 Jamais balancer, quitte à devoir souffrir (11)
 

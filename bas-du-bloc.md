@@ -4,7 +4,7 @@
 Assis en bas du bloc (6)
 La mif est soudée, rien nous provoque (9)
 Les gyrophares, le choc (6)
-On s'disperse, on connaît l'époque (9)
+Chacun fuit, on connaît trop l'époque (9)
 
 ## Couplet 2
 La rue m'a fait grandir (6)
@@ -13,10 +13,10 @@ Les grands m'ont dit « tenir » (6)
 Jamais balancer, quitte à devoir souffrir (11)
 
 ## Couplet 3
-Mama prie chaque soir (6)
+Mama prie tous les soirs (6)
 Pour jamais voir son fils au parloir (9)
 Mais la rue, c'est le noir (6)
-Des frères tombés, j'ai vu l'désespoir (9)
+Des frérots partis, c'est l'désespoir (9)
 
 ## Couplet 4
 Ici c'est jour et nuit (6)

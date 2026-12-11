@@ -2,32 +2,32 @@
 
 ## Couplet 1
 Assis en bas du bloc (6)
-Les flockos jaloux rien nous provoque (9)
-Gyro des keufs le choc (6)
-Chacun fuit, on connaît trop l'époque (9)
+Les flockos nous matent aucun provoque (9)
+Le cœur dur comme un roc (6)
+Quand les keufs tournent ici rien nous choque (9)
 
 ## Couplet 2
 La rue m'a fait grandir (6)
 En téci t'apprends vite à jamais fléchir (11)
 Mon négro faut tenir (6)
-Ces igos de puta ils ont su trahir (11)
+Igo de puta tous ceux qui vont trahir (11)
 
 ## Couplet 3
-La reum prie tous les soirs (6)
+La reum prie dans le noir (6)
 Pour jamais voir son fils au parloir (9)
-Plus de dehek le noir (6)
-Les frérots partis quel désespoir (9)
+Plus de dehek le soir (6)
+Les frérots tombés quel désespoir (9)
 
 ## Couplet 4
 On nehess pas la nuit (6)
-T-max sapé 1.1 jusqu'à minuit (11)
-Fakalay cet ennui (6)
+En 1.1 sur le T-max à minuit (11)
+Fakalay ton appui (6)
 Ici personne a lâché personne a fui (11)
 
 ## Outro
 Igo j'ai tout subi (6)
 Le gwer du bât c'est mon frère aussi (9)
-Du béton sans répit (6)
+Le béton m'a nourri (6)
 Ici c'est la rue la vraie ma vie (9)
 
 ---
